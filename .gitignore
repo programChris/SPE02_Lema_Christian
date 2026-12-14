@@ -1,0 +1,8 @@
+*.o
+*.out
+*.exe
+srtf
+app
+a.out
+.DS_Store
+*~
