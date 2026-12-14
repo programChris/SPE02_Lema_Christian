@@ -35,51 +35,62 @@ P1[0-2] P2[2-4] P3[4-5] P2[5-7] P4[7-11] P1[11-16]
 |P4        |11       |2        |6       |7|
 
 Espera promedio: 3.00
+
 Retorno promedio: 7.00
+
 Respuesta promedio: 3.25
 
+
 ## Ejemplo Propio
-Proceso,Llegada,Rafaga
-P1,0,5
-P2,1,3
-P3,3,1
-P4,4,6
-P5,6,1
+|Proceso|Llegada|Rafaga|
+|-------|--------|------|
+|P1|0|5|
+|P2|1|3|
+|P3|3|1|
+|P4|4|6|
+|P5|6|1|
 
 Diagrama de Gantt:
 P1[0-1] P2[1-4] P3[4-5] P1[5-6] P5[6-7] P1[7-10] P4[10-16]
 
-Proceso   Fin   Espera   Retorno   Respuesta
-P1        10       5       10          0
-P2         4       0        3          1
-P3         5       1        2          4
-P4        16       6       12         10
-P5         7       0        1          6
+|Proceso   |Fin   |Espera   |Retorno   |Respuesta|
+|--------|---------|-----------|--------|--------|
+|P1        |10       |5      | 10       |   0|
+|P2         |4      |0       | 3         | 1|
+|P3         |5       |1       | 2         | 4|
+|P4        |16       |6       |12         |10|
+|P5         |7       |0        |1         | 6|
 
 Espera promedio: 2.40
+
 Retorno promedio: 5.60
+
 Respuesta promedio: 4.20
 
 ## Ejemplo Común
-Proceso,Llegada,Rafaga
-P1,0,6
-P2,2,2
-P3,3,8
-P4,5,3
-P5,7,4
+|Proceso|Llegada|Rafaga|
+|-------|-------|------|
+|P1|0|6|
+|P2|2|2|
+|P3|3|8|
+|P4|5|3|
+|P5|7|4|
 
 Diagrama de Gantt:
 P1[0-2] P2[2-4] P1[4-5] P4[5-8] P5[8-12] P1[12-15] P3[15-23]
 
-Proceso   Fin   Espera   Retorno   Respuesta
-P1        15       9       15          0
-P2         4       0        2          2
-P3        23      12       20         12
-P4         8       0        3          5
-P5        12       1        5          8
+|Proceso |  Fin |  Espera |  Retorno  | Respuesta |
+|--------|---------|-----------|--------|--------|
+P1     |   15     |  9  |     15       |   0
+P2     |    4     |  0   |     2      |    2
+P3      |  23    |  12    |   20     |    12
+P4       |  8   |    0     |   3    |      5
+P5     |  12   |    1      |  5    |      8
 
 Espera promedio: 4.40
+
 Retorno promedio: 9.00
+
 Respuesta promedio: 5.40
 
 ## Conclusiones
